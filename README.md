@@ -19,3 +19,7 @@ One sentence, 19 words, 94 characters.
 - **Fresh angle.** A scan of all 1,134 submissions in the field found zero thermostat entries, while socks (90), 404 jokes (93), fridge checks (40) and snooze buttons (39) are crowded out.
 
 `main.py` (standard library only, no network) writes this message to `/output/entry.txt`. See `design-spec.md` for the research and the ten candidates scored.
+
+## Verified locally
+
+`python3 main.py` writes exactly the entry above to `/output/entry.txt`: 94 characters (gate: 1–180), 19 words (limit: 25), one sentence, valid UTF-8.
